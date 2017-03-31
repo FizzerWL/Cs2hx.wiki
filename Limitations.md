@@ -1,4 +1,3 @@
-# Limitations
 C# and haXe are quite similar in most ways, which made CS2HX fairly easy to write.  However, there are a few key gotchas that you need to be aware of.
 
 Most limitations easy to work around by making minor adjustments to your C# code, however some limitations can be a bit annoying.  For more guidance on how to work through converting your code to work with CS2HX, see the [Getting Started] guide.

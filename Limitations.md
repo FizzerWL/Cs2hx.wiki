@@ -32,20 +32,6 @@ if (variable != null) ...    //Don't do this
 if (variable.HasValue) ...  //Do this 
 ```
 
-## "Using" statements must reference a local variable
-
-CS2HX transforms your "using" statements to a try/catch block.  Since the code in the using condition gets called beforehand in C# and afterwards in haXe, you can't put code with side-effects into the using condition.  For example:
-
-Don't do:
-```C#
-	using (SomeMethod()) { ... }
-```
-
-Instead, do:
-```C#
-	var someObject = SomeMethod();
-	using (someObject) { ... }
-```
 
 ## Casts from float/double to int must be explicit
 

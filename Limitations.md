@@ -32,23 +32,6 @@ if (variable != null) ...    //Don't do this
 if (variable.HasValue) ...  //Do this 
 ```
 
-
-## Casts from float/double to int must be explicit
-
-haXe cannot do integer division.  Any division in haXe automatically produces floating point numbers.  Therefore, to do integer division, you must be explicit.
-
-Instead of doing:
-
-```C#
-	int i = someInt / someOtherInt;
-```
-
-Do this:
-
-```C#
-	int i = (int)(someInt / someOtherInt);
-```
-
 ## Dictionaries and HashSets
 
 The Dictionary<> and HashSet<> generic types work a bit differently.  .net's GetHashCode() methods will not be used when determining equality, therefore you should not use complex types as hash indexes.  Keep your indexes to strings, numeric types, and Guids.

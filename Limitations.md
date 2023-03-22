@@ -44,6 +44,10 @@ You cannot return from within a "lock" or "using" block.  Instead, save your ret
 
 CS2HX does not support C# events.  Instead, you can replace it with a delegate if you just need a single handler, or if you need multiple handlers you can write your own class in C# that manages a list of delegates.
 
+## typeof
+
+The typeof operator is only supported when using it as an argument to Enum.GetValues() or Enum.Parse().  You should instead use the .GetType() function.
+
 ## Base class libraries
 
 Of course, CS2HX does not implement every single method in .net's base class libraries.  You should check the "system" directory to see what types and methods are supported.  If you use something that's not implemented, you may have to implement that method or type yourself.
